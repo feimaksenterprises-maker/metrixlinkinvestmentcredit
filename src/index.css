@@ -1,0 +1,219 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* METRIXLINK INVESTMENT BANK Design System 
+Banking-grade colors, gradients, fonts, etc. All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Core Banking Brand Colors */
+    --background: 215 20% 98%;
+    --foreground: 210 100% 9%;
+    
+    /* Deep Navy Primary */
+    --primary: 210 100% 9%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 210 80% 15%;
+    --primary-glow: 210 60% 25%;
+    
+    /* Emerald Accent */
+    --emerald: 158 64% 52%;
+    --emerald-light: 158 64% 65%;
+    --emerald-dark: 158 64% 35%;
+    
+    /* Banking UI Colors */
+    --card: 0 0% 100%;
+    --card-foreground: 210 100% 9%;
+    --card-border: 220 13% 91%;
+    
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 100% 9%;
+    
+    --secondary: 215 15% 96%;
+    --secondary-foreground: 210 100% 9%;
+    
+    --muted: 215 15% 96%;
+    --muted-foreground: 215 10% 46%;
+    
+    --accent: 215 15% 96%;
+    --accent-foreground: 210 100% 9%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    
+    --success: 158 64% 52%;
+    --success-foreground: 0 0% 100%;
+    
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --input-focus: 158 64% 52%;
+    --ring: 158 64% 52%;
+    
+    /* Banking Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-light)));
+    --gradient-emerald: linear-gradient(135deg, hsl(var(--emerald)), hsl(var(--emerald-light)));
+    --gradient-hero: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--primary-glow)) 50%, hsl(var(--emerald-dark)) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100% / 0.9), hsl(0 0% 100% / 0.6));
+    
+    /* Banking Shadows */
+    --shadow-banking: 0 4px 20px -2px hsl(var(--primary) / 0.1);
+    --shadow-card: 0 2px 10px -2px hsl(var(--primary) / 0.05);
+    --shadow-emerald: 0 8px 30px -8px hsl(var(--emerald) / 0.3);
+    
+    /* Banking Typography */
+    --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+    
+    /* Transitions */
+    --transition-banking: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-smooth: all 0.2s ease-in-out;
+    
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark Mode Banking Colors */
+    --background: 210 100% 9%;
+    --foreground: 215 20% 98%;
+    
+    --primary: 158 64% 52%;
+    --primary-foreground: 210 100% 9%;
+    --primary-light: 158 64% 65%;
+    --primary-glow: 158 50% 40%;
+    
+    --card: 210 80% 15%;
+    --card-foreground: 215 20% 98%;
+    --card-border: 210 60% 25%;
+    
+    --popover: 210 80% 15%;
+    --popover-foreground: 215 20% 98%;
+    
+    --secondary: 210 60% 20%;
+    --secondary-foreground: 215 20% 98%;
+    
+    --muted: 210 60% 20%;
+    --muted-foreground: 215 10% 65%;
+    
+    --accent: 210 60% 20%;
+    --accent-foreground: 215 20% 98%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --border: 210 60% 25%;
+    --input: 210 60% 25%;
+    --ring: 158 64% 52%;
+
+    --sidebar-background: 210 100% 9%;
+    --sidebar-foreground: 215 20% 98%;
+    --sidebar-primary: 158 64% 52%;
+    --sidebar-primary-foreground: 210 100% 9%;
+    --sidebar-accent: 210 80% 15%;
+    --sidebar-accent-foreground: 215 20% 98%;
+    --sidebar-border: 210 60% 25%;
+    --sidebar-ring: 158 64% 52%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    line-height: 1.6;
+  }
+  
+  /* Banking Typography */
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight;
+  }
+  
+  /* Banking Utilities */
+  .gradient-primary { background: var(--gradient-primary); }
+  .gradient-emerald { background: var(--gradient-emerald); }
+  .gradient-hero { background: var(--gradient-hero); }
+  .gradient-card { background: var(--gradient-card); }
+  
+  .shadow-banking { box-shadow: var(--shadow-banking); }
+  .shadow-card { box-shadow: var(--shadow-card); }
+  .shadow-emerald { box-shadow: var(--shadow-emerald); }
+  
+  .transition-banking { transition: var(--transition-banking); }
+  .transition-smooth { transition: var(--transition-smooth); }
+  
+  /* Banking Animation Classes */
+  .animate-fade-in {
+    animation: fadeIn 0.6s ease-out;
+  }
+  
+  .animate-slide-up {
+    animation: slideUp 0.5s ease-out;
+  }
+  
+  .animate-glow {
+    animation: glow 2s ease-in-out infinite alternate;
+  }
+}
+
+@layer components {
+  /* Banking Button Variants */
+  .btn-hero {
+    @apply bg-gradient-to-r from-emerald-600 to-emerald-500 text-white shadow-emerald hover:shadow-lg transition-banking;
+  }
+  
+  .btn-banking {
+    @apply bg-primary text-primary-foreground shadow-banking hover:bg-primary/90 transition-banking;
+  }
+  
+  /* Banking Card Styles */
+  .card-banking {
+    @apply bg-card border border-card-border shadow-card backdrop-blur-sm transition-banking;
+  }
+  
+  .card-premium {
+    @apply gradient-card border border-white/20 shadow-banking backdrop-blur-sm;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { 
+    opacity: 0; 
+    transform: translateY(20px); 
+  }
+  to { 
+    opacity: 1; 
+    transform: translateY(0); 
+  }
+}
+
+@keyframes glow {
+  from { box-shadow: 0 0 20px hsl(var(--emerald) / 0.3); }
+  to { box-shadow: 0 0 30px hsl(var(--emerald) / 0.6); }
+}
